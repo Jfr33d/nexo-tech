@@ -1,11 +1,11 @@
 import { defineStore } from 'pinia'
 import * as api from '../services/api.js'
 export const useProductos = defineStore('productos',{
- state:()=>({lista:[],categorias:[],cargando:false,error:''}),
+ state:()=>({lista:[],categorias:[],cargando:false,cargado:false,error:''}),
  actions:{
   async cargar(){
    this.cargando=true;this.error=''
-   try{const [productos,categorias]=await Promise.all([api.obtenerProductos(),api.obtenerCategorias()]);this.lista=productos;this.categorias=categorias}
+   try{const [productos,categorias]=await Promise.all([api.obtenerProductos(),api.obtenerCategorias()]);this.lista=productos;this.categorias=categorias;this.cargado=true}
    catch(e){this.error='No se pudo conectar con la API. Comprueba el servidor y vuelve a intentar.'}
    finally{this.cargando=false}
   },

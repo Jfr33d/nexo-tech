@@ -15,7 +15,7 @@ const imagenesPorModelo = {
   'ASRock Phantom 750W': 'images/producto-18.webp'
 }
 
-const imagen = computed(() => props.producto.imagen || imagenesPorModelo[props.producto.nombre] || '')
+const imagen = computed(() => String(props.producto.imagen || imagenesPorModelo[props.producto.nombre] || ''))
 watch(imagen, () => error.value = false)
 
 const icono = computed(() => ({

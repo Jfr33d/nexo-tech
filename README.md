@@ -26,6 +26,12 @@ JSON Server crea db.json a partir de db.seed.json en el primer arranque. Para re
 - db.seed.json: catálogo inicial; stock y popularidad son de demostración.
 - tests/catalogo.test.js: pruebas de funciones puras.
 
+## Configurador
+
+Selecciona el producto disponible más barato de cada tipo según el perfil. Económico considera todos los productos disponibles del tipo, sin filtrar por perfil. Prioriza los artículos de menor precio para cubrir más tipos sin superar el presupuesto; informa los tipos faltantes y distingue un subtotal parcial del total de un setup completo. No comprueba compatibilidad técnica.
+
+El formulario de administración permite editar los perfiles. El carrito sincroniza precio y stock al cargar el catálogo o modificar el inventario.
+
 ## Endpoints
 
 | Método | Ruta | Uso |
@@ -40,9 +46,9 @@ JSON Server crea db.json a partir de db.seed.json en el primer arranque. Para re
 
 Repositorio: https://github.com/Jfr33d/nexo-tech
 
-API: crear Web Service en Render, conectar este repositorio y usar build command npm ci, start command npm start. Comprobar https://...onrender.com/health y https://...onrender.com/api/productos. La base JSON en alojamiento gratuito puede reiniciarse; no usar datos reales. La API es pública sin autenticación y permite cambios de demostración.
+API pública: https://nexo-tech.onrender.com/api/productos. Para crear otro Web Service en Render, conectar este repositorio y usar build command npm ci, start command npm start. Comprobar https://...onrender.com/health y https://...onrender.com/api/productos. La base JSON en alojamiento gratuito puede reiniciarse; no usar datos reales. La API es pública sin autenticación y permite cambios de demostración.
 
-Frontend: importar repositorio en Vercel como Vite; agregar variable de entorno VITE_API_URL con la URL de Render + /api. Build npm run build, output dist. Comprobar que el catálogo se cargue desde la API pública. URL final: completar tras publicar.
+Frontend: importar repositorio en Vercel como Vite; agregar variable de entorno VITE_API_URL con la URL de Render + /api. Build npm run build, output dist. Comprobar que el catálogo se cargue desde la API pública. URL final: https://nexo-tech-two.vercel.app/
 
 ## Fuentes de referencia
 
@@ -54,6 +60,6 @@ Frontend: importar repositorio en Vercel como Vite; agregar variable de entorno 
 - Cyberpuerta: https://www.cyberpuerta.mx/
 - Micro Center: https://www.microcenter.com/
 
-Imágenes de producto de los catálogos de referencia, usadas con fines ilustrativos académicos; sus derechos corresponden a sus titulares. Los artículos sin fotografía utilizan un icono. No se copió el diseño de ninguna tienda.
+Imágenes de producto de los catálogos de referencia, usadas con fines ilustrativos académicos; sus derechos corresponden a sus titulares. Los 18 productos iniciales tienen fotografías WebP locales; si alguna imagen falla se utiliza un icono. No se copió el diseño de ninguna tienda.
 
 Autor: Leonardo Freed Parada Sanchez.

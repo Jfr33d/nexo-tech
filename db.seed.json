@@ -58,7 +58,7 @@
         "gaming",
         "estudio"
       ],
-      "imagen": "",
+      "imagen": "images/producto-3.webp",
       "descripcion": "Redragon Draconic: producto de periféricos para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://todoentlg.com/perifericos/teclados"
@@ -143,7 +143,7 @@
         "trabajo",
         "economico"
       ],
-      "imagen": "",
+      "imagen": "images/producto-7.webp",
       "descripcion": "Sony WH-CH520: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://www.multicenter.com/tecnologia/audio/audifonos"
@@ -164,7 +164,7 @@
         "trabajo",
         "diseno"
       ],
-      "imagen": "",
+      "imagen": "images/producto-8.webp",
       "descripcion": "Sony WH-CH720N: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://www.multicenter.com/tecnologia/audio/audifonos"
@@ -270,7 +270,7 @@
         "trabajo",
         "diseno"
       ],
-      "imagen": "",
+      "imagen": "images/producto-13.webp",
       "descripcion": "KingSpec SSD 512 GB: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://todoentlg.com/"
@@ -291,7 +291,7 @@
         "gaming",
         "streaming"
       ],
-      "imagen": "",
+      "imagen": "images/producto-14.webp",
       "descripcion": "DeepCool Reverse 530: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://todoentlg.com/"
@@ -375,7 +375,7 @@
       "perfiles": [
         "gaming"
       ],
-      "imagen": "",
+      "imagen": "images/producto-18.webp",
       "descripcion": "ASRock Phantom 750W: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://todoentlg.com/"

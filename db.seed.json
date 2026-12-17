@@ -1,0 +1,411 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Logitech G203",
+      "marca": "Logitech",
+      "categoriaId": 3,
+      "tipo": "mouse",
+      "precio": 363,
+      "precioAnterior": 0,
+      "stock": 12,
+      "popular": true,
+      "fechaRegistro": "2026-12-02",
+      "nuevo": false,
+      "perfiles": [
+        "gaming",
+        "estudio"
+      ],
+      "imagen": "images/producto-1.webp",
+      "descripcion": "Logitech G203: producto de periféricos para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/perifericos/mouses"
+    },
+    {
+      "id": 2,
+      "nombre": "Redragon K1NG M724",
+      "marca": "Redragon",
+      "categoriaId": 3,
+      "tipo": "mouse",
+      "precio": 255,
+      "precioAnterior": 0,
+      "stock": 8,
+      "popular": true,
+      "fechaRegistro": "2026-12-14",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "economico"
+      ],
+      "imagen": "images/producto-2.webp",
+      "descripcion": "Redragon K1NG M724: producto de periféricos para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/perifericos/mouses"
+    },
+    {
+      "id": 3,
+      "nombre": "Redragon Draconic",
+      "marca": "Redragon",
+      "categoriaId": 3,
+      "tipo": "teclado",
+      "precio": 422,
+      "precioAnterior": 0,
+      "stock": 9,
+      "popular": true,
+      "fechaRegistro": "2026-12-04",
+      "nuevo": false,
+      "perfiles": [
+        "gaming",
+        "estudio"
+      ],
+      "imagen": "",
+      "descripcion": "Redragon Draconic: producto de periféricos para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/perifericos/teclados"
+    },
+    {
+      "id": 4,
+      "nombre": "Redragon Kumara RGB",
+      "marca": "Redragon",
+      "categoriaId": 3,
+      "tipo": "teclado",
+      "precio": 560,
+      "precioAnterior": 0,
+      "stock": 5,
+      "popular": false,
+      "fechaRegistro": "2026-12-12",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "streaming"
+      ],
+      "imagen": "images/producto-4.webp",
+      "descripcion": "Redragon Kumara RGB: producto de periféricos para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/perifericos/teclados"
+    },
+    {
+      "id": 5,
+      "nombre": "Sony INZONE H3",
+      "marca": "Sony",
+      "categoriaId": 4,
+      "tipo": "audifonos",
+      "precio": 699,
+      "precioAnterior": 749,
+      "stock": 6,
+      "popular": true,
+      "fechaRegistro": "2026-12-01",
+      "nuevo": false,
+      "perfiles": [
+        "gaming",
+        "streaming"
+      ],
+      "imagen": "images/producto-5.webp",
+      "descripcion": "Sony INZONE H3: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://elgeniox.com/"
+    },
+    {
+      "id": 6,
+      "nombre": "Logitech G335",
+      "marca": "Logitech",
+      "categoriaId": 4,
+      "tipo": "audifonos",
+      "precio": 765,
+      "precioAnterior": 0,
+      "stock": 7,
+      "popular": true,
+      "fechaRegistro": "2026-12-02",
+      "nuevo": false,
+      "perfiles": [
+        "gaming",
+        "streaming"
+      ],
+      "imagen": "images/producto-6.webp",
+      "descripcion": "Logitech G335: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://elgeniox.com/"
+    },
+    {
+      "id": 7,
+      "nombre": "Sony WH-CH520",
+      "marca": "Sony",
+      "categoriaId": 4,
+      "tipo": "audifonos",
+      "precio": 379,
+      "precioAnterior": 439,
+      "stock": 10,
+      "popular": true,
+      "fechaRegistro": "2026-12-03",
+      "nuevo": false,
+      "perfiles": [
+        "estudio",
+        "trabajo",
+        "economico"
+      ],
+      "imagen": "",
+      "descripcion": "Sony WH-CH520: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://www.multicenter.com/tecnologia/audio/audifonos"
+    },
+    {
+      "id": 8,
+      "nombre": "Sony WH-CH720N",
+      "marca": "Sony",
+      "categoriaId": 4,
+      "tipo": "audifonos",
+      "precio": 799,
+      "precioAnterior": 1019,
+      "stock": 5,
+      "popular": false,
+      "fechaRegistro": "2026-12-08",
+      "nuevo": true,
+      "perfiles": [
+        "trabajo",
+        "diseno"
+      ],
+      "imagen": "",
+      "descripcion": "Sony WH-CH720N: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://www.multicenter.com/tecnologia/audio/audifonos"
+    },
+    {
+      "id": 9,
+      "nombre": "Havit SK894BT",
+      "marca": "Havit",
+      "categoriaId": 4,
+      "tipo": "parlante",
+      "precio": 409,
+      "precioAnterior": 509,
+      "stock": 4,
+      "popular": true,
+      "fechaRegistro": "2026-12-16",
+      "nuevo": true,
+      "perfiles": [
+        "streaming",
+        "economico"
+      ],
+      "imagen": "images/producto-9.webp",
+      "descripcion": "Havit SK894BT: producto de audio para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://elgeniox.com/"
+    },
+    {
+      "id": 10,
+      "nombre": "UGREEN Robot 30W",
+      "marca": "UGREEN",
+      "categoriaId": 5,
+      "tipo": "bateria",
+      "precio": 639,
+      "precioAnterior": 799,
+      "stock": 8,
+      "popular": true,
+      "fechaRegistro": "2026-12-15",
+      "nuevo": true,
+      "perfiles": [
+        "estudio",
+        "trabajo"
+      ],
+      "imagen": "images/producto-10.webp",
+      "descripcion": "UGREEN Robot 30W: producto de accesorios para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://elgeniox.com/"
+    },
+    {
+      "id": 11,
+      "nombre": "Amazon Fire TV Stick 4K",
+      "marca": "Amazon",
+      "categoriaId": 5,
+      "tipo": "streaming",
+      "precio": 669,
+      "precioAnterior": 0,
+      "stock": 6,
+      "popular": false,
+      "fechaRegistro": "2026-12-02",
+      "nuevo": false,
+      "perfiles": [
+        "streaming"
+      ],
+      "imagen": "images/producto-11.webp",
+      "descripcion": "Amazon Fire TV Stick 4K: producto de accesorios para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://elgeniox.com/"
+    },
+    {
+      "id": 12,
+      "nombre": "Lenovo IdeaPad 1",
+      "marca": "Lenovo",
+      "categoriaId": 1,
+      "tipo": "laptop",
+      "precio": 3369,
+      "precioAnterior": 0,
+      "stock": 4,
+      "popular": true,
+      "fechaRegistro": "2026-12-03",
+      "nuevo": false,
+      "perfiles": [
+        "estudio",
+        "trabajo",
+        "economico"
+      ],
+      "imagen": "images/producto-12.webp",
+      "descripcion": "Lenovo IdeaPad 1: producto de computación para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://elgeniox.com/"
+    },
+    {
+      "id": 13,
+      "nombre": "KingSpec SSD 512 GB",
+      "marca": "KingSpec",
+      "categoriaId": 2,
+      "tipo": "ssd",
+      "precio": 860,
+      "precioAnterior": 0,
+      "stock": 12,
+      "popular": false,
+      "fechaRegistro": "2026-12-12",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "trabajo",
+        "diseno"
+      ],
+      "imagen": "",
+      "descripcion": "KingSpec SSD 512 GB: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/"
+    },
+    {
+      "id": 14,
+      "nombre": "DeepCool Reverse 530",
+      "marca": "DeepCool",
+      "categoriaId": 2,
+      "tipo": "gabinete",
+      "precio": 800,
+      "precioAnterior": 0,
+      "stock": 4,
+      "popular": false,
+      "fechaRegistro": "2026-12-11",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "streaming"
+      ],
+      "imagen": "",
+      "descripcion": "DeepCool Reverse 530: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/"
+    },
+    {
+      "id": 15,
+      "nombre": "ASRock B860M ROCK WiFi D5",
+      "marca": "ASRock",
+      "categoriaId": 2,
+      "tipo": "placa",
+      "precio": 1560,
+      "precioAnterior": 0,
+      "stock": 3,
+      "popular": false,
+      "fechaRegistro": "2026-12-10",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "diseno"
+      ],
+      "imagen": "images/producto-15.webp",
+      "descripcion": "ASRock B860M ROCK WiFi D5: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/"
+    },
+    {
+      "id": 16,
+      "nombre": "MSI GeForce RTX 5060 Gaming 2X",
+      "marca": "MSI",
+      "categoriaId": 2,
+      "tipo": "gpu",
+      "precio": 7020,
+      "precioAnterior": 0,
+      "stock": 2,
+      "popular": true,
+      "fechaRegistro": "2026-12-09",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "diseno",
+        "streaming"
+      ],
+      "imagen": "images/producto-16.webp",
+      "descripcion": "MSI GeForce RTX 5060 Gaming 2X: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/"
+    },
+    {
+      "id": 17,
+      "nombre": "MSI Ventus RTX 5070 12 GB",
+      "marca": "MSI",
+      "categoriaId": 2,
+      "tipo": "gpu",
+      "precio": 13070,
+      "precioAnterior": 0,
+      "stock": 2,
+      "popular": true,
+      "fechaRegistro": "2026-12-03",
+      "nuevo": false,
+      "perfiles": [
+        "gaming",
+        "diseno"
+      ],
+      "imagen": "images/producto-17.webp",
+      "descripcion": "MSI Ventus RTX 5070 12 GB: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/"
+    },
+    {
+      "id": 18,
+      "nombre": "ASRock Phantom 750W",
+      "marca": "ASRock",
+      "categoriaId": 2,
+      "tipo": "fuente",
+      "precio": 1298,
+      "precioAnterior": 0,
+      "stock": 5,
+      "popular": false,
+      "fechaRegistro": "2026-12-04",
+      "nuevo": false,
+      "perfiles": [
+        "gaming"
+      ],
+      "imagen": "",
+      "descripcion": "ASRock Phantom 750W: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Computación",
+      "icono": "laptop"
+    },
+    {
+      "id": 2,
+      "nombre": "Componentes",
+      "icono": "cpu"
+    },
+    {
+      "id": 3,
+      "nombre": "Periféricos",
+      "icono": "keyboard"
+    },
+    {
+      "id": 4,
+      "nombre": "Audio",
+      "icono": "headphones"
+    },
+    {
+      "id": 5,
+      "nombre": "Accesorios",
+      "icono": "cable"
+    }
+  ]
+}

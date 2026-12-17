@@ -1,0 +1,9 @@
+<script setup>
+import {ref} from 'vue'
+import {useRouter} from 'vue-router'
+import {Zap,Search,ShoppingBag,Settings,Menu} from 'lucide-vue-next'
+import {useCarrito} from '../stores/carrito.js'
+const router=useRouter(),carrito=useCarrito(),buscar=ref(''),abierto=ref(false)
+function buscarProductos(){router.push({path:'/catalogo',query:{q:buscar.value}});abierto.value=false}
+</script>
+<template><header class="header"><div class="topline">Propuesta académica · Santa Cruz, Bolivia · Precios de referencia</div><div class="header-main shell"><RouterLink to="/" class="logo"><span class="logo-icon"><Zap :size="24" fill="currentColor"/></span><span>nexo<span class="accent">tech.</span><small>TECNOLOGÍA A TU MEDIDA</small></span></RouterLink><form class="search" @submit.prevent="buscarProductos"><Search :size="20"/><input aria-label="Buscar productos" placeholder="Busca por producto o marca..." v-model="buscar"><button type="submit" aria-label="Buscar"><Search :size="18"/></button></form><div class="header-actions"><RouterLink to="/administracion" title="Administración" aria-label="Administración"><Settings :size="22"/></RouterLink><RouterLink class="cart-icon" to="/carrito" aria-label="Carrito"><ShoppingBag :size="24"/><b>{{carrito.cantidad}}</b></RouterLink><button class="mobile-menu" @click="abierto=!abierto" aria-label="Menú"><Menu/></button></div></div><nav :class="{expanded:abierto}" class="nav shell" @click="abierto=false"><RouterLink to="/">Inicio</RouterLink><RouterLink to="/catalogo">Catálogo</RouterLink><RouterLink :to="{path:'/catalogo',query:{modo:'ofertas'}}">Ofertas</RouterLink><RouterLink :to="{path:'/catalogo',query:{modo:'populares'}}">Más populares</RouterLink><RouterLink :to="{path:'/catalogo',query:{modo:'novedades'}}">Novedades</RouterLink><RouterLink class="setup-link" to="/setup"><Zap :size="17"/> Crea tu setup</RouterLink></nav></header></template>

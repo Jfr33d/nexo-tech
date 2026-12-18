@@ -13,7 +13,13 @@ Vue 3 (Composition API), Vite, JavaScript ES6, Vue Router, Pinia, Axios, JSON Se
 3. En otra terminal: `npm run dev` (http://localhost:5173).
 4. Pruebas de lógica: `npm test`. Compilación: `npm run build`.
 
-JSON Server crea db.json a partir de db.seed.json en el primer arranque. Para reiniciar los datos de demostración, detenga el servidor y elimine db.json (solo si desea perder los cambios), después ejecute npm run api nuevamente.
+JSON Server crea db.json a partir de db.seed.json en el primer arranque. Si ya tenías la primera versión del catálogo, reinicia la API después de actualizar el código. El servidor añade los modelos nuevos una sola vez y mantiene los productos que editaste o registraste. No hace falta eliminar db.json.
+
+## Catálogo de demostración
+
+Los 32 productos iniciales se distribuyen en 5 categorías y 12 tipos. Computación incluye 4 laptops, Componentes tiene 11 productos, Periféricos 6, Audio 7 y Accesorios 4. El inventario inicial suma 195 unidades. Los precios en bolivianos son de referencia, con enlaces en cada ficha. Las fotos se documentan en [Fuentes de imágenes](FUENTES_IMAGENES.md).
+
+Para probar el configurador con estos datos, usa Bs 7.900 y marca mouse, teclado, audífonos y laptop. Gaming cubre los cuatro tipos por Bs 7.854 con la HP Victus. Económico los cubre por Bs 4.353 con la Lenovo IdeaPad 1. Los resultados pueden cambiar al editar el catálogo.
 
 ## Arquitectura
 
@@ -60,6 +66,6 @@ Frontend: importar repositorio en Vercel como Vite; agregar variable de entorno 
 - Cyberpuerta: https://www.cyberpuerta.mx/
 - Micro Center: https://www.microcenter.com/
 
-Imágenes de producto de los catálogos de referencia, usadas con fines ilustrativos académicos; sus derechos corresponden a sus titulares. Los 18 productos iniciales tienen fotografías WebP locales; si alguna imagen falla se utiliza un icono. No se copió el diseño de ninguna tienda.
+Imágenes de producto de los catálogos de referencia, usadas con fines ilustrativos académicos; sus derechos corresponden a sus titulares. Los 32 productos iniciales tienen fotografías WebP locales. Si alguna imagen falla se utiliza un icono. No se copió el diseño de ninguna tienda.
 
 Autor: Leonardo Freed Parada Sanchez.

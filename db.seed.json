@@ -379,6 +379,310 @@
       "descripcion": "ASRock Phantom 750W: producto de componentes para el catálogo académico. Consulte las especificaciones del fabricante antes de una compra real.",
       "vendedor": "Catálogo de demostración",
       "fuente": "https://todoentlg.com/"
+    },
+    {
+      "id": 19,
+      "nombre": "ASUS VivoBook 15 E1504FA",
+      "marca": "ASUS",
+      "categoriaId": 1,
+      "tipo": "laptop",
+      "precio": 7340,
+      "precioAnterior": 0,
+      "stock": 5,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "estudio",
+        "trabajo",
+        "diseno"
+      ],
+      "imagen": "images/producto-19.webp",
+      "descripcion": "Laptop de 15,6 pulgadas Full HD con Ryzen 5 7520U, 16 GB de RAM y SSD de 512 GB. Una opción para estudiar y trabajar con varias aplicaciones.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://compu.star.com.bo/tienda/producto/asus-vivobook-e1504fa-ws51-ryzen-5-40-8gb-512gb-156-fhd"
+    },
+    {
+      "id": 20,
+      "nombre": "HP Victus 15-fa0031dx",
+      "marca": "HP",
+      "categoriaId": 1,
+      "tipo": "laptop",
+      "precio": 6550,
+      "precioAnterior": 0,
+      "stock": 4,
+      "popular": true,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "estudio",
+        "trabajo"
+      ],
+      "imagen": "images/producto-20.webp",
+      "descripcion": "Laptop para juegos con pantalla Full HD de 15,6 pulgadas a 144 Hz, Intel Core i5-12450H, 8 GB de RAM y SSD de 512 GB.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://www.pc.com.bo/assets/html/hp15-fa0031dx.html"
+    },
+    {
+      "id": 21,
+      "nombre": "Lenovo LOQ 15IAX9",
+      "marca": "Lenovo",
+      "categoriaId": 1,
+      "tipo": "laptop",
+      "precio": 10300,
+      "precioAnterior": 0,
+      "stock": 3,
+      "popular": true,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "streaming",
+        "diseno"
+      ],
+      "imagen": "images/producto-21.webp",
+      "descripcion": "Laptop con Intel Core i5-12450HX, GeForce RTX 3050 de 6 GB, 8 GB de RAM y SSD de 512 GB. Pantalla Full HD de 15,6 pulgadas a 144 Hz.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://compu.star.com.bo/tienda/producto/lenovo-loq-15iax9-intel-core-i5-12450hx-8gb-512gb-ssd-rtx-3050-6gb"
+    },
+    {
+      "id": 22,
+      "nombre": "Redragon Cobra M711W",
+      "marca": "Redragon",
+      "categoriaId": 3,
+      "tipo": "mouse",
+      "precio": 290,
+      "precioAnterior": 0,
+      "stock": 10,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "estudio",
+        "trabajo",
+        "streaming"
+      ],
+      "imagen": "images/producto-22.webp",
+      "descripcion": "Mouse con cable en acabado Lunar White, botones laterales e iluminación RGB.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/rdcobram711w-wh"
+    },
+    {
+      "id": 23,
+      "nombre": "Redragon Fizz RGB",
+      "marca": "Redragon",
+      "categoriaId": 3,
+      "tipo": "teclado",
+      "precio": 350,
+      "precioAnterior": 0,
+      "stock": 8,
+      "popular": true,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "trabajo",
+        "streaming"
+      ],
+      "imagen": "images/producto-23.webp",
+      "descripcion": "Teclado compacto con carcasa transparente e iluminación RGB. Su formato deja más espacio para el mouse.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/fizz-rgb-transparente"
+    },
+    {
+      "id": 24,
+      "nombre": "Sony WF-C510",
+      "marca": "Sony",
+      "categoriaId": 4,
+      "tipo": "audifonos",
+      "precio": 449,
+      "precioAnterior": 549,
+      "stock": 9,
+      "popular": true,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "estudio",
+        "trabajo"
+      ],
+      "imagen": "images/producto-24.webp",
+      "descripcion": "Audífonos inalámbricos de formato intrauditivo con estuche de carga para escuchar música y atender llamadas.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://www.multicenter.com/audifonos-true-wireless-wf-c510-azul-sony/p"
+    },
+    {
+      "id": 25,
+      "nombre": "JBL Go 4",
+      "marca": "JBL",
+      "categoriaId": 4,
+      "tipo": "parlante",
+      "precio": 609,
+      "precioAnterior": 0,
+      "stock": 7,
+      "popular": true,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "estudio",
+        "trabajo",
+        "gaming"
+      ],
+      "imagen": "images/producto-25.webp",
+      "descripcion": "Parlante Bluetooth portátil con asa integrada para llevarlo junto a la mochila o usarlo sobre el escritorio.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://nextlevel.com.bo/products/jbl-go4"
+    },
+    {
+      "id": 26,
+      "nombre": "Xiaomi Power Bank Lite 10000 mAh",
+      "marca": "Xiaomi",
+      "categoriaId": 5,
+      "tipo": "bateria",
+      "precio": 260,
+      "precioAnterior": 0,
+      "stock": 10,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "estudio",
+        "trabajo",
+        "streaming",
+        "gaming"
+      ],
+      "imagen": "images/producto-26.webp",
+      "descripcion": "Batería portátil de 10.000 mAh con carga de hasta 22,5 W para teléfonos y otros accesorios compatibles.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://sofmat.com.bo/productos/xiaomi-power-bank-2s/"
+    },
+    {
+      "id": 27,
+      "nombre": "Xiaomi TV Box S 4K (3.ª gen.)",
+      "marca": "Xiaomi",
+      "categoriaId": 5,
+      "tipo": "streaming",
+      "precio": 580,
+      "precioAnterior": 0,
+      "stock": 6,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "streaming"
+      ],
+      "imagen": "images/producto-27.webp",
+      "descripcion": "Reproductor multimedia con Google TV, conexión Wi-Fi 6 y control remoto. Permite reproducir contenido en 4K en televisores compatibles.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://supersmartbolivia.com/producto/android-tv-box-xiaomi-tv-box-s-3ra-generacion-4k-uhd-google-tv-wifi-6/"
+    },
+    {
+      "id": 28,
+      "nombre": "Crucial P3 Plus 1 TB",
+      "marca": "Crucial",
+      "categoriaId": 2,
+      "tipo": "ssd",
+      "precio": 1930,
+      "precioAnterior": 0,
+      "stock": 5,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "trabajo",
+        "gaming",
+        "diseno"
+      ],
+      "imagen": "images/producto-28.webp",
+      "descripcion": "Unidad SSD M.2 NVMe de 1 TB para almacenar juegos, programas y proyectos. Requiere una ranura M.2 compatible.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/m2crucialp3plus1tb"
+    },
+    {
+      "id": 29,
+      "nombre": "DeepCool CC560 ARGB",
+      "marca": "DeepCool",
+      "categoriaId": 2,
+      "tipo": "gabinete",
+      "precio": 730,
+      "precioAnterior": 0,
+      "stock": 4,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "streaming"
+      ],
+      "imagen": "images/producto-29.webp",
+      "descripcion": "Gabinete negro con panel lateral transparente y ventiladores con iluminación ARGB para un equipo de escritorio.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/cc560-argb-black"
+    },
+    {
+      "id": 30,
+      "nombre": "ASRock B850 Steel Legend WiFi",
+      "marca": "ASRock",
+      "categoriaId": 2,
+      "tipo": "placa",
+      "precio": 2845,
+      "precioAnterior": 0,
+      "stock": 3,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "diseno"
+      ],
+      "imagen": "images/producto-30.webp",
+      "descripcion": "Placa madre con chipset B850, conectividad Wi-Fi y soporte para memoria DDR5. Verifica el procesador y el tamaño del gabinete antes de elegirla.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/b850stldwf5"
+    },
+    {
+      "id": 31,
+      "nombre": "Gigabyte GeForce RTX 3070 Gaming OC",
+      "marca": "Gigabyte",
+      "categoriaId": 2,
+      "tipo": "gpu",
+      "precio": 5445,
+      "precioAnterior": 0,
+      "stock": 3,
+      "popular": true,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "gaming",
+        "streaming",
+        "diseno"
+      ],
+      "imagen": "images/producto-31.webp",
+      "descripcion": "Tarjeta gráfica dedicada con 8 GB de memoria y refrigeración de tres ventiladores para juegos y edición de video.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/gig3070oc"
+    },
+    {
+      "id": 32,
+      "nombre": "DeepCool PF600X 600 W",
+      "marca": "DeepCool",
+      "categoriaId": 2,
+      "tipo": "fuente",
+      "precio": 605,
+      "precioAnterior": 0,
+      "stock": 6,
+      "popular": false,
+      "fechaRegistro": "2026-12-18",
+      "nuevo": true,
+      "perfiles": [
+        "trabajo",
+        "gaming"
+      ],
+      "imagen": "images/producto-32.webp",
+      "descripcion": "Fuente de alimentación ATX de 600 W con certificación 80 Plus Bronze. Revisa la potencia y los conectores requeridos por tu equipo.",
+      "vendedor": "Catálogo de demostración",
+      "fuente": "https://todoentlg.com/products/deepcool-pf600x-atx-600w-80plus-bronze"
     }
   ],
   "categorias": [
@@ -407,5 +711,8 @@
       "nombre": "Accesorios",
       "icono": "cable"
     }
-  ]
+  ],
+  "meta": {
+    "versionCatalogo": 2
+  }
 }

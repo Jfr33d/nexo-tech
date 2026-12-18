@@ -5,12 +5,13 @@ import {Swiper,SwiperSlide} from 'swiper/vue'
 import {Navigation,Pagination} from 'swiper/modules'
 import 'swiper/css';import 'swiper/css/navigation';import 'swiper/css/pagination'
 import {useProductos} from '../stores/productos.js'
+import {filtrarProductos} from '../utils/catalogo.js'
 import ProductCard from '../components/ProductCard.vue'
 import ProductImage from '../components/ProductImage.vue'
 const store=useProductos()
 const ofertas=computed(()=>store.lista.filter(p=>p.precioAnterior>p.precio).slice(0,4))
 const populares=computed(()=>store.lista.filter(p=>p.popular).slice(0,4))
-const novedades=computed(()=>store.lista.filter(p=>p.nuevo).slice(0,4))
+const novedades=computed(()=>filtrarProductos(store.lista,{modo:'novedades'}).slice(0,4))
 const hero=computed(()=>store.lista.find(p=>p.id===16)||store.lista[0])
 const heroAudio=computed(()=>store.lista.find(p=>p.id===5)||store.lista[0])
 const icons={laptop:Laptop,cpu:Cpu,keyboard:Keyboard,headphones:Headphones,cable:Cable}
